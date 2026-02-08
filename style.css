@@ -1,0 +1,144 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "Segoe UI", system-ui, sans-serif;
+  background: radial-gradient(circle at top, #1a1a1a, #0b0b0b);
+  color: #f2f2f2;
+  min-height: 100vh;
+}
+
+/* CENTRALIZAÇÃO */
+.page {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+/* CARD DO INVENTÁRIO */
+.inventario {
+  width: 360px;
+  background: linear-gradient(180deg, #1f1f1f, #141414);
+  border-radius: 14px;
+  padding: 20px;
+  border: 1px solid #2e2e2e;
+  box-shadow:
+    0 10px 30px rgba(0, 0, 0, 0.7),
+    inset 0 0 0 1px rgba(255,255,255,0.03);
+}
+
+/* TÍTULO */
+.inventario h2 {
+  margin: 0 0 10px;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+}
+
+/* BARRA DE PESO */
+.status-bar {
+  width: 100%;
+  height: 16px;
+  background: #2a2a2a;
+  border-radius: 999px;
+  overflow: hidden;
+  margin: 12px 0 6px;
+}
+
+.status-fill {
+  height: 100%;
+  width: 0%;
+  background: linear-gradient(
+    90deg,
+    #4dff00,
+    #ffe600,
+    #ff3b3b
+  );
+  transition: width 0.35s ease;
+}
+
+/* TEXTO DO PESO */
+.peso-atual {
+  font-weight: bold;
+}
+
+.inventario p {
+  text-align: center;
+  margin: 0 0 12px;
+  font-size: 0.9rem;
+  opacity: 0.9;
+}
+
+/* FORM */
+.form {
+  display: grid;
+  grid-template-columns: 1fr 110px;
+  gap: 8px;
+  margin-bottom: 12px;
+}
+
+.form input {
+  padding: 8px 10px;
+  border-radius: 8px;
+  border: 1px solid #333;
+  background: #111;
+  color: #fff;
+  outline: none;
+}
+
+.form input::placeholder {
+  color: #777;
+}
+
+.form button {
+  grid-column: span 2;
+  padding: 9px;
+  border-radius: 10px;
+  border: none;
+  background: linear-gradient(90deg, #444, #666);
+  color: #fff;
+  cursor: pointer;
+  font-weight: 500;
+  transition: transform 0.1s, box-shadow 0.1s;
+}
+
+.form button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.4);
+}
+
+/* LISTA DE ITENS */
+.lista-itens {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.lista-itens li {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background: #1a1a1a;
+  padding: 8px 10px;
+  margin-bottom: 6px;
+  border-radius: 8px;
+  border: 1px solid #2b2b2b;
+  font-size: 0.9rem;
+}
+
+/* BOTÃO REMOVER */
+.lista-itens button {
+  background: none;
+  border: none;
+  color: #ff5c5c;
+  font-size: 1rem;
+  cursor: pointer;
+  padding: 0 6px;
+}
+
+.lista-itens button:hover {
+  color: #ff8a8a;
+}

@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Inventário</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Container de centralização -->
+  <div class="page">
+
+    <!-- Inventário -->
+    <div class="inventario" data-personagem="vinicius" data-max="15">
+      <h2>🎒 Inventário — Vinícius</h2>
+
+      <div class="status-bar">
+        <div class="status-fill"></div>
+      </div>
+
+      <p>Peso: <span class="peso-atual">0</span> / 15 kg</p>
+
+      <div class="form">
+        <input type="text" class="item-nome" placeholder="Nome do item">
+        <input type="text" class="item-peso" placeholder="Peso (ex: 1,2)">
+        <button class="add-item">Adicionar</button>
+      </div>
+
+      <ul class="lista-itens"></ul>
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
